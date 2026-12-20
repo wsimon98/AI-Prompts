@@ -1,6 +1,6 @@
 # ChatGPT-Prompts
 
-Welcome to wsimon98's ChatGPT Prompts Repository! Here, you can find a collection of prompts that can be used to generate responses from the ChatGPT language model. 
+Welcome to wsimon98's ChatGPT Prompts Repository! Here, you can find a collection of prompts that can be used to generate responses from ChatGPT and other AI assistants. 
 
 ## What is ChatGPT?
 
@@ -11,6 +11,10 @@ ChatGPT is a large-scale pre-trained natural language processing model developed
 The prompts in this repository are organized into different categories, such as "conversation starters," "creative writing," "philosophical questions," and more. You can browse the categories and choose a prompt that interests you, or you can search for a specific keyword using the search bar. 
 
 Once you've found a prompt that you like, simply copy and paste it into the interface of your ChatGPT-powered application or tool, and wait for the model to generate a response. You can experiment with different prompts and tweak them to suit your needs.
+
+## Muse Prompts
+
+- [Multi-Agent Command Center](Muse/Agent-Team-Command-Center.md) - A reusable setup prompt for a personalized Muse agent team, scheduled tasks, supervisor reporting, shared workflows, self-repair, and a private Command Center in Spaces.
 
 ## Contributing to the Repository
 
